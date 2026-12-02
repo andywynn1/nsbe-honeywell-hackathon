@@ -1,3 +1,3 @@
 # nsbe-honeywell-hackathon
-
-Andrew, Dany, Naima
+The Best Team In The World
+Andrew & Dany
